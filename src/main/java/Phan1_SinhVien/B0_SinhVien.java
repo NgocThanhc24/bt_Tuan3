@@ -18,7 +18,6 @@ public class B0_SinhVien {
         this.hoTen = hoTen;
         this.diemTB = diemTB;
     }
-
     @Override
     public String toString() {
         return maSV + ";" + hoTen + ";" + diemTB;

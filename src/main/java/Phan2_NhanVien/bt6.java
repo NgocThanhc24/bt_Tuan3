@@ -16,7 +16,7 @@ public class bt6 {
         List<NhanVien> danhSach;
 
         // Đọc danh sách từ file nhanvien.dat
-        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream("nhanvien.txt"))) {
+        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream("nhanvien.dat"))) {
             danhSach = (List<NhanVien>) ois.readObject();
 
             // In thông tin ra màn hình

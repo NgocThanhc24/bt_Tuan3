@@ -13,7 +13,6 @@ import java.util.*;
 public class BT2_DocSinhVien {
   public static void main(String[] args) throws IOException {
         List<B0_SinhVien> list = new ArrayList<>();
-
         try (BufferedReader br = new BufferedReader(new FileReader("sinhvien.txt"))) {
             String line;
             while ((line = br.readLine()) != null) {

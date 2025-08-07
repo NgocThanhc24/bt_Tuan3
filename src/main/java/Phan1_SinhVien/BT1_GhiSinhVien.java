@@ -23,7 +23,6 @@ public class BT1_GhiSinhVien {
                 pw.println(sv.toString());
             }
         }
-
         System.out.println("Đã ghi file sinhvien.txt");
     }
 }

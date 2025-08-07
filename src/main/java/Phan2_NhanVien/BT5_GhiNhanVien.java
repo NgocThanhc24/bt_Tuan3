@@ -19,9 +19,9 @@ public class BT5_GhiNhanVien {
         danhSach.add(new NhanVien("NV03", "Le Quoc Trong", 28));
 
         // Ghi danh sách vào file nhanvien.dat
-        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("nhanvien.txt"))) {
+        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("nhanvien.dat"))) {
             oos.writeObject(danhSach);
-            System.out.println("Da ghi danh sach nhan vien vao file nhanvien.txt");
+            System.out.println("Da ghi danh sach nhan vien vao file nhanvien.dat");
         } catch (IOException e) {
             System.out.println("Loi ghi file: " + e.getMessage());
         }

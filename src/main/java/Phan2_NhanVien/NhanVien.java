@@ -13,7 +13,6 @@ public class NhanVien implements Serializable {
      private String maSo;
     private String hoTen;
     private int tuoi;
-
     public NhanVien(String maSo, String hoTen, int tuoi) {
         this.maSo = maSo;
         this.hoTen = hoTen;
